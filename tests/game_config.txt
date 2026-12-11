@@ -1,0 +1,9 @@
+set baseSpeed = 120.0
+set gravity = -9.8
+set gravityMagnitude = {gravity abs()}
+set sprintSpeed = {baseSpeed 1.5 *}
+set spawnPoint = list(0.0, 50.0)
+set levels = list(
+    list('Forest', 1.0, list(100.0, 200.0)),
+    list('Dungeon', 2.0, list({baseSpeed 2.0 *}, 50.))
+)

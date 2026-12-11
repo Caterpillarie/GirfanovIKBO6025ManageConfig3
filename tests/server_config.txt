@@ -1,0 +1,10 @@
+set workers = 4.0
+set connectionsPerWorker = 256.0
+set maxConnections = {workers connectionsPerWorker *}
+set timeoutSec = 30.0
+set retryTimeoutSec = {timeoutSec 10.0 -}
+set allowedHosts = list('api.example.com', 'auth.example.com')
+set nodes = list(
+    list('node1', 8081., 1.0),
+    list('node2', 8082., 0.5)
+)

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <baseSpeed>120.0</baseSpeed>
+  <gravity>-9.8</gravity>
+  <gravityMagnitude>9.8</gravityMagnitude>
+  <sprintSpeed>180.0</sprintSpeed>
+  <spawnPoint>
+    <item>0.0</item>
+    <item>50.0</item>
+  </spawnPoint>
+  <levels>
+    <item>
+      <item>Forest</item>
+      <item>1.0</item>
+      <item>
+        <item>100.0</item>
+        <item>200.0</item>
+      </item>
+    </item>
+    <item>
+      <item>Dungeon</item>
+      <item>2.0</item>
+      <item>
+        <item>240.0</item>
+        <item>50.0</item>
+      </item>
+    </item>
+  </levels>
+</config>
