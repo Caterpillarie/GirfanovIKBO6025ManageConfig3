@@ -129,10 +129,18 @@ class Parser(private val tokens: List<Token>) {
 
     private fun applyAbs(stack: ArrayDeque<ConfigValue>, token: Token) {
         if (stack.isEmpty()) {
-            throw ConfigSyntaxException("Недостаточно операндов для abs()", token.line, token.column)
+            throw ConfigSyntaxException(
+                "Недостаточно операндов для abs()",
+                token.line,
+                token.column
+            )
         }
         val arg = stack.removeLast() as? ConfigValue.NumberVal
-            ?: throw ConfigSyntaxException("Функция abs() требует число", token.line, token.column)
+            ?: throw ConfigSyntaxException(
+                "Функция abs() требует число",
+                token.line,
+                token.column
+            )
         stack.addLast(ConfigValue.NumberVal(abs(arg.value)))
     }
 

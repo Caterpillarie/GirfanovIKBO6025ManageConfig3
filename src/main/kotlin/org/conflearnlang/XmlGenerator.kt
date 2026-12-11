@@ -48,11 +48,20 @@ class XmlGenerator {
         return sb.toString()
     }
 
-    private fun appendElement(sb: StringBuilder, tagName: String, value: ConfigValue, indent: Int) {
+    private fun appendElement(
+        sb: StringBuilder,
+        tagName: String,
+        value: ConfigValue,
+        indent: Int
+    ) {
         val pad = "  ".repeat(indent)
         when (value) {
-            is ConfigValue.NumberVal -> sb.appendLine("$pad<$tagName>${formatNum(value)}</$tagName>")
-            is ConfigValue.StringVal -> sb.appendLine("$pad<$tagName>${escape(value)}</$tagName>")
+            is ConfigValue.NumberVal -> sb.appendLine(
+                "$pad<$tagName>${formatNum(value)}</$tagName>"
+            )
+            is ConfigValue.StringVal -> sb.appendLine(
+                "$pad<$tagName>${escape(value)}</$tagName>"
+            )
             is ConfigValue.ListVal -> appendList(sb, tagName, value, indent)
         }
     }
